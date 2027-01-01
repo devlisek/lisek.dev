@@ -1,5 +1,5 @@
 <footer>
-	<p>&copy; 2023-2026 lisek.dev. All rights reserved.</p>
+	<p>&copy; 2023-2027 lisek.dev. All rights reserved.</p>
 </footer>
 
 <style>
