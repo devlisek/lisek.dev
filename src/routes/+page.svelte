@@ -66,9 +66,9 @@
     }
 </style>
 
-<img src={favicon} alt="Favicon" class="self-center justify-self-center col-span-2" style="width: 100%;" />
+<img src={favicon} alt="Favicon" class="self-center justify-self-center" style="width: 100%;" />
 
-<div class="flex flex-col self-center justify-center gap-1 col-span-2">
+<div class="flex flex-col self-center justify-center gap-1">
     <h1 class="text-4xl font-bold">Beyond just development.</h1>
     <p>Mobile developer, porting engineer, open-source contributor.</p>
     <br />

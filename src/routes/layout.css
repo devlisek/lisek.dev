@@ -26,7 +26,7 @@ body {
 main {
 	min-height: calc(100vh - 10rem);
 	display: grid;
-	grid-template-columns: repeat(5, minmax(0, 1fr));
+	grid-template-columns: 3fr 2fr 3fr;
 	padding: 1rem 0;
 	gap: 1rem;
 }
